@@ -1,6 +1,6 @@
 # AXO
 
-> AXO is a family of self-serve software products on axo.nz: AXO Links (short links, smart app links, QR codes and click analytics), BrandPulse (logo and brand data API with an MCP server), CloudAI (cloud and AI spend control) and AOS (governed AI agents for SaaS, on-premises and air-gapped networks). Every product has a free plan or a free trial; there are no sales calls. Contact: reach@axo.nz.
+> AXO is a family of self-serve software products on axo.nz: AXO Links (short links, smart app links, QR codes and click analytics), BrandPulse (logo and brand data API with an MCP server), CloudAI (cloud and AI spend control), AOS (governed AI agents for SaaS, on-premises and air-gapped networks), Zellar (creator storefronts with a 0% Zellar fee) and Radar (a short tech and AI feed). Every product has a free plan or a free trial; there are no sales calls. Contact: reach@axo.nz.
 
 SOC 2 and ISO 27001 certification in progress. Our controls are designed to SOC 2 and ISO 27001 requirements. This repository holds product information only, no source code.
 
@@ -10,6 +10,8 @@ SOC 2 and ISO 27001 certification in progress. Our controls are designed to SOC 
 - [BrandPulse](https://brands.axo.nz): logo and brand data API and Clearbit Logo API replacement; logo URL https://brands.axo.nz/api/public/logo/<domain> needs no key; 5,000 free API calls a month; remote MCP server at https://brands.axo.nz/mcp. Sign up: https://brands.axo.nz/auth
 - [CloudAI](https://cloudai.axo.nz): every cloud, AI and SaaS bill on one read-only screen, spike and budget alerts, AI agent costs, unused Copilot seats, daily CISA KEV check. 30-day free trial, no card. Sign up: https://cloudai.axo.nz/signin
 - [AOS](https://aos.axo.nz): AI agents as governed digital employees with permissions, human approvals, budgets, audit trail and kill switch; AOS Cloud, self-hosted or air-gapped with local models; built-in MCP server; scoped JWT webhooks. 14-day trial. Sign up: https://aos.axo.nz/auth
+- [Zellar](https://zellar.axo.nz): link-in-bio storefront for creators at zellar.axo.nz/@handle; sell digital downloads, paid links and tips; buyers pay the creator's own Stripe account (Stripe Connect), 0% Zellar transaction fee; 10 interface languages including Arabic and Hindi. Free to start; paid plans not open yet. Example: https://zellar.axo.nz/@demo. Sign up: https://zellar.axo.nz/sign-in
+- [Radar](https://radar.axo.nz): one short feed for tech and AI; curated 60–80-word cards from Hacker News, Hugging Face, GitHub, Y Combinator and security advisories (CISA KEV, vendor security blogs); peer room under generated handles; Apple or Google sign-in. Checkout not open yet. Start: https://radar.axo.nz/app
 
 ## Files in this repository
 
@@ -28,6 +30,7 @@ SOC 2 and ISO 27001 certification in progress. Our controls are designed to SOC 
 - https://brands.axo.nz/llms.txt and https://brands.axo.nz/llms-full.txt
 - https://cloudai.axo.nz/llms.txt and https://cloudai.axo.nz/llms-full.txt
 - https://aos.axo.nz/llms.txt and https://aos.axo.nz/llms-full.txt
+- Zellar and Radar are described in https://axo.nz/llms-full.txt
 
 ## Optional
 

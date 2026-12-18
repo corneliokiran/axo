@@ -1,6 +1,6 @@
 # AXO
 
-**Practical software for growing teams: smarter links, brand data, cloud and AI cost control, and governed AI agents.**
+**Practical software for growing teams and creators: smarter links, brand data, cloud and AI cost control, governed AI agents, creator storefronts and a short tech and AI feed.**
 
 AXO is a family of self-serve products on [axo.nz](https://axo.nz/?utm_source=github&utm_medium=repo&utm_campaign=axo_public). Every product has a free plan or a free trial. Sign up, try it and pay online. You don't need to talk to anyone.
 
@@ -10,6 +10,8 @@ AXO is a family of self-serve products on [axo.nz](https://axo.nz/?utm_source=gi
 | **[BrandPulse](products/brandpulse.md)** | Logo and brand data API: send a domain, get the logo, colours and company basics | [Get an API key](https://brands.axo.nz/auth?utm_source=github&utm_medium=repo&utm_campaign=axo_public) |
 | **[CloudAI](products/cloudai.md)** | Every cloud, AI and SaaS bill on one screen, with alerts before costs spike | [Start the 30-day trial](https://cloudai.axo.nz/signin?utm_source=github&utm_medium=repo&utm_campaign=axo_public) |
 | **[AOS](products/aos.md)** | AI agents as governed digital employees: permissions, approvals, audit trail, kill switch. SaaS, on-premises or air-gapped | [Start the 14-day trial](https://aos.axo.nz/auth?utm_source=github&utm_medium=repo&utm_campaign=axo_public) |
+| **[Zellar](products/zellar.md)** | Creator storefront in your link in bio: sell downloads, paid links and tips, paid straight to your own Stripe, 0% Zellar fee | [Create your storefront](https://zellar.axo.nz/sign-in?utm_source=github&utm_medium=repo&utm_campaign=axo_public) |
+| **[Radar](products/radar.md)** | One short feed for tech and AI: curated cards from Hacker News, Hugging Face, GitHub and security advisories, plus a peer room | [Open the feed](https://radar.axo.nz/app?utm_source=github&utm_medium=repo&utm_campaign=axo_public) |
 
 ## AXO Links: free plan
 
@@ -23,6 +25,8 @@ Smart app links open your app when it is installed, or send people to the right 
 - **I need company logos and brand colours in my product, or a replacement for the Clearbit Logo API.** [BrandPulse](products/brandpulse.md)
 - **Our cloud and AI bills keep surprising us.** [CloudAI](products/cloudai.md)
 - **We want AI agents to do real work, under our rules and inside our network.** [AOS](products/aos.md)
+- **I sell digital products and want a shop in my bio without giving up a cut.** [Zellar](products/zellar.md)
+- **I want to keep up with tech and AI in a few minutes a day.** [Radar](products/radar.md)
 
 ## For AI agents and developers
 
@@ -43,4 +47,4 @@ This repository has product information only. It contains no source code. The pr
 
 Questions: **reach@axo.nz**
 
-© AXO. All rights reserved. AXO, AOS, BrandPulse and CloudAI are AXO product names.
+© AXO. All rights reserved. AXO, AOS, BrandPulse, CloudAI, Zellar and Radar are AXO product names.

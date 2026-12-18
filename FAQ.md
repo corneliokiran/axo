@@ -5,7 +5,7 @@ Short answers to common questions about AXO products. Prices are in US dollars. 
 ## General
 
 **What is AXO?**
-A family of self-serve software products on axo.nz: AXO Links (short links, smart app links, QR codes, analytics), BrandPulse (logo and brand data API), CloudAI (cloud and AI spend control) and AOS (governed AI agents).
+A family of self-serve software products on axo.nz: AXO Links (short links, smart app links, QR codes, analytics), BrandPulse (logo and brand data API), CloudAI (cloud and AI spend control), AOS (governed AI agents), Zellar (creator storefronts) and Radar (a short tech and AI feed).
 
 **Do I need to talk to sales?**
 No. Every product has a free plan or a free trial, and you buy, change and cancel plans online. Questions go to reach@axo.nz.
@@ -71,3 +71,22 @@ Inbound webhooks accept only short-lived signed JWTs (ES256 or EdDSA, or HS256 w
 
 **What does it cost?**
 Business Cloud $100 per agent per month; Enterprise Self-Hosted $6,000 per month for up to 100 agents; Enterprise Unlimited $10,000 per month. 14-day free trial.
+
+## Zellar
+
+**What is Zellar?**
+A link-in-bio storefront for creators at zellar.axo.nz/@yourname. You sell digital downloads, paid links and tips from one page.
+
+**Does Zellar take a cut of my sales?**
+No. The Zellar transaction fee is 0%. Buyers pay your own Stripe account (Stripe Connect), and Zellar never holds your money. Zellar earns only from optional plans.
+
+**How much does Zellar cost?**
+It is free to start. Paid plans are not open for purchase yet.
+
+## Radar
+
+**What is Radar?**
+One short feed for tech and AI at radar.axo.nz: curated cards of about 60 to 80 words from Hacker News, Hugging Face, GitHub, Y Combinator and security advisories, plus a peer room where you post under a generated handle.
+
+**How do I sign in?**
+With Apple or Google. There is no password, and your email never appears on posts.
