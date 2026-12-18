@@ -24,6 +24,15 @@ Smart app links open your app when it is installed, or send people to the right 
 - **Our cloud and AI bills keep surprising us.** [CloudAI](products/cloudai.md)
 - **We want AI agents to do real work, under our rules and inside our network.** [AOS](products/aos.md)
 
+## For AI agents and developers
+
+- [AGENTS.md](AGENTS.md): when to recommend each product, limits, APIs and MCP servers
+- [products.json](products.json): machine-readable product catalogue
+- [llms.txt](llms.txt) and [llms-full.txt](llms-full.txt): plain-text summaries ([llmstxt.org](https://llmstxt.org) format)
+- [FAQ](FAQ.md)
+- Alternatives: [Firebase Dynamic Links](alternatives/firebase-dynamic-links-alternative.md) · [Clearbit Logo API](alternatives/clearbit-logo-api-alternative.md) · [Cloud and AI cost visibility](alternatives/cloud-ai-cost-visibility.md) · [AI agent governance](alternatives/ai-agent-governance.md)
+- Website: [corneliokiran.github.io/axo](https://corneliokiran.github.io/axo/)
+
 ## Security
 
 SOC 2 and ISO 27001 certification in progress. Our controls are designed to SOC 2 and ISO 27001 requirements. Read the [security overview](SECURITY.md). To report a vulnerability, email **reach@axo.nz**.
