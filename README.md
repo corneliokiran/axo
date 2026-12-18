@@ -26,7 +26,7 @@ Smart app links open your app when it is installed, or send people to the right 
 
 ## Security
 
-Read the [security overview](SECURITY.md). To report a vulnerability, email **reach@axo.nz**.
+SOC 2 and ISO 27001 certification in progress. Our controls are designed to SOC 2 and ISO 27001 requirements. Read the [security overview](SECURITY.md). To report a vulnerability, email **reach@axo.nz**.
 
 ## About this repository
 

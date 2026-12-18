@@ -8,14 +8,20 @@ Each AI agent gets a role, a manager, a budget and clear permissions: read, anal
 
 - **Human approvals** for risky actions, with time-limited authority given by named people.
 - **Full audit trail** of what each agent read, decided and did, with a step-by-step replay.
-- **Instant kill switch** and spending limits for each agent and for the whole organisation.
+- **Governed agents:** every action passes approvals, per-agent budgets and an instant kill switch for one agent, a department or the whole organisation.
 - **Data protection:** card numbers, bank details, IDs and secrets are masked or blocked on the way in and out. Outgoing messages are checked for leaks before they are sent.
 - **Connects to enterprise systems:** Salesforce, SAP, Oracle, Microsoft 365, Workday, ServiceNow, databases and more. Every connection goes through one governed gateway.
-- **Works with outside AI assistants** through MCP, under the same rules.
-- **Bring your own models:** choose a model per organisation or per agent, including models you host yourself.
+- **Built-in MCP server:** outside AI assistants use AOS tools under the same rules and audit.
+- **Context compaction:** long agent runs fold older steps into a structured summary (goal, decisions, facts, open tasks, tool results). You can read it while the run is going; the original steps stay in the audit log.
+- **Secure webhooks:** other systems start agents with short-lived signed JWTs, limited to the APIs and agents you choose, with replay protection, key rotation and revocation.
+- **Bring your own models:** choose a model per organisation or per agent, including models you host yourself. AOS finds Ollama, LM Studio and vLLM servers in your network.
 - **Security operations:** send activity to your SIEM, alert your on-call team and keep connection secrets in your own vault.
-- **Single sign-on** with your identity provider (Entra ID, Okta, Google Workspace, Keycloak and other OIDC providers).
+- **Single sign-on and roles** with your identity provider (Entra ID, Okta, Google Workspace, Keycloak and other OIDC providers).
 - Available in English, Arabic, French, Spanish, German and more.
+
+## Compliance
+
+SOC 2 and ISO 27001 certification in progress. Our controls are designed to SOC 2 and ISO 27001 requirements.
 
 ## Who it's for
 
